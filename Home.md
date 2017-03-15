@@ -9,5 +9,3 @@
 * The project restrictions are using Turkish language on coding and UI areas.
 
 * The application was live on Google Play Store back in the 2014 but not available anymore.
-
-![](http://imgur.com/a/npoDz)
