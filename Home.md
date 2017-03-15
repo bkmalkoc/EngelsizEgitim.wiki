@@ -10,4 +10,4 @@
 
 * The application was live on Google Play Store back in the 2014 but not available anymore.
 
-![Screen Shots](http://imgur.com/a/npoDz)
+![](http://imgur.com/a/npoDz)
